@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "Z:\\TP Diciembre Programacion\\PrimerProyecto\\PrimerProyecto.csproj": {}
+    "C:\\Users\\49701561\\Nueva carpeta\\TP-Diciembre\\PrimerProyecto\\PrimerProyecto.csproj": {}
   },
   "projects": {
-    "Z:\\TP Diciembre Programacion\\PrimerProyecto\\PrimerProyecto.csproj": {
+    "C:\\Users\\49701561\\Nueva carpeta\\TP-Diciembre\\PrimerProyecto\\PrimerProyecto.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "Z:\\TP Diciembre Programacion\\PrimerProyecto\\PrimerProyecto.csproj",
+        "projectUniqueName": "C:\\Users\\49701561\\Nueva carpeta\\TP-Diciembre\\PrimerProyecto\\PrimerProyecto.csproj",
         "projectName": "PrimerProyecto",
-        "projectPath": "Z:\\TP Diciembre Programacion\\PrimerProyecto\\PrimerProyecto.csproj",
+        "projectPath": "C:\\Users\\49701561\\Nueva carpeta\\TP-Diciembre\\PrimerProyecto\\PrimerProyecto.csproj",
         "packagesPath": "C:\\Users\\49701561\\.nuget\\packages\\",
-        "outputPath": "Z:\\TP Diciembre Programacion\\PrimerProyecto\\obj\\",
+        "outputPath": "C:\\Users\\49701561\\Nueva carpeta\\TP-Diciembre\\PrimerProyecto\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

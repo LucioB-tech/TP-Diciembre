@@ -8,3 +8,33 @@
 </div>
 
 
+
+<div class="landing">
+
+    <section class="landing-hero">
+        <div class="hero-grid">
+            <div class="hero-texto">
+                <h1>Bicicletas Disponibles <span>elegi las mejores bicicletas!</span></h1>
+
+                <p>
+                    @foreach (Bicicleta bicileta in ViewBag.lista)
+           {
+                <p>@bicileta.Id</p>
+                <p>@bicileta.Marca</p>
+                <p>@bicileta.Modelo</p>
+                <p>@bicileta.Disponible</p>
+
+
+
+
+           }
+                </p>
+
+            
+
+            <form action="@Url.Action("CrearAlquiler", "Home")"
+              method="post">
+
+
+
+

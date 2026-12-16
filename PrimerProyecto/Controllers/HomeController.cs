@@ -16,8 +16,8 @@ public class HomeController : Controller
     public IActionResult Index()
     {
         BD bd = new BD();
-        bd.ObtenerBicicletas()
-        
+        ViewBag.lista = bd.ObtenerBicicletas();
+
         return View();
     }
 
@@ -25,6 +25,15 @@ public class HomeController : Controller
     {
         return View();
     }
+
+    public IActionResult CrearAlquiler(string nombre, int Id, int cantHoras )
+
+    {
+      BD bd = new BD();
+      bd.AgregarAlquiler(nombre, Id, cantHoras);
+      return View("Index");
+    }
+         
 
     [ResponseCache(Duration = 0, Location = ResponseCacheLocation.None, NoStore = true)]
     public IActionResult Error()

@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "/6FhOb1uiT4=",
+  "dgSpecHash": "gYqbFM+t20Q=",
   "success": true,
-  "projectFilePath": "Z:\\TP Diciembre Programacion\\PrimerProyecto\\PrimerProyecto.csproj",
+  "projectFilePath": "C:\\Users\\49701561\\Nueva carpeta\\TP-Diciembre\\PrimerProyecto\\PrimerProyecto.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\49701561\\.nuget\\packages\\dapper\\2.1.100\\dapper.2.1.100.nupkg.sha512",
     "C:\\Users\\49701561\\.nuget\\packages\\microsoft.bcl.cryptography\\10.0.15\\microsoft.bcl.cryptography.10.0.15.nupkg.sha512",
